@@ -1,0 +1,34 @@
+# Visual Studio build output and local state
+.vs/
+*.vcxproj.user
+*.suo
+/Project1/**/x64/
+/Project1/**/x86/
+/Project1/**/Debug/
+/Project1/**/Release/
+
+# Qt Creator and qmake output
+/QTversion/build*/
+/QTversion/debug/
+/QTversion/release/
+/QTversion/.qmake.stash
+/QTversion/Makefile*
+/QTversion/*.pro.user*
+/QTversion/object_script.*
+/QTversion/ui_*.h
+/QTversion/moc_*.cpp
+/QTversion/qrc_*.cpp
+/QTversion/.qtc_clangd/
+
+# Local class records and private coursework
+record.txt
+/QTversion/**/*.dat
+/论文/课程设计报告.doc*
+/论文/~$*
+
+# Desktop metadata
+.DS_Store
+Thumbs.db
+
+# Keep editable coursework diagrams local
+/论文/*.vsdx
